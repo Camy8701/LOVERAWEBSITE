@@ -1,0 +1,8 @@
+{
+  "name": "lovera-website",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "serve": "python3 -m http.server 2090 --bind 127.0.0.1"
+  }
+}
